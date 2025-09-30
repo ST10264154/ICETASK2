@@ -1,0 +1,12 @@
+C:\Users\lab_services_student\Desktop\ICE2\src\models\bin\Debug\net9.0\Microsoft.Samples.Cosmos.Table.Quickstart.Models.deps.json
+C:\Users\lab_services_student\Desktop\ICE2\src\models\bin\Debug\net9.0\Microsoft.Samples.Cosmos.Table.Quickstart.Models.dll
+C:\Users\lab_services_student\Desktop\ICE2\src\models\bin\Debug\net9.0\Microsoft.Samples.Cosmos.Table.Quickstart.Models.pdb
+C:\Users\lab_services_student\Desktop\ICE2\src\models\obj\Debug\net9.0\Microsoft.Samples.Cosmos.Table.Quickstart.Models.csproj.AssemblyReference.cache
+C:\Users\lab_services_student\Desktop\ICE2\src\models\obj\Debug\net9.0\Microsoft.Samples.Cosmos.Table.Quickstart.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\Desktop\ICE2\src\models\obj\Debug\net9.0\Microsoft.Samples.Cosmos.Table.Quickstart.Models.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\Desktop\ICE2\src\models\obj\Debug\net9.0\Microsoft.Samples.Cosmos.Table.Quickstart.Models.AssemblyInfo.cs
+C:\Users\lab_services_student\Desktop\ICE2\src\models\obj\Debug\net9.0\Microsoft.Samples.Cosmos.Table.Quickstart.Models.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\Desktop\ICE2\src\models\obj\Debug\net9.0\Microsoft.Samples.Cosmos.Table.Quickstart.Models.dll
+C:\Users\lab_services_student\Desktop\ICE2\src\models\obj\Debug\net9.0\refint\Microsoft.Samples.Cosmos.Table.Quickstart.Models.dll
+C:\Users\lab_services_student\Desktop\ICE2\src\models\obj\Debug\net9.0\Microsoft.Samples.Cosmos.Table.Quickstart.Models.pdb
+C:\Users\lab_services_student\Desktop\ICE2\src\models\obj\Debug\net9.0\ref\Microsoft.Samples.Cosmos.Table.Quickstart.Models.dll
